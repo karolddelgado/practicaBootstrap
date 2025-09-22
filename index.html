@@ -1,0 +1,304 @@
+<!DOCTYPE html> 
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda de Maquillaje - Bootstrap 5</title>
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> 
+  
+  <!-- Google Fonts: Roboto Serif -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Toastify CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+  
+  <!-- CSS personalizado -->
+  <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+  <header> 
+    <div class="container-fluid">
+      <div class="align-items-center">
+        <div class="profile-info">
+          <h1>Tienda de Maquillaje</h1>          
+          <div class="social-icons">
+            <a href="https://facebook.com" target="_blank" title="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="https://instagram.com" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="mailto:contacto@tiendamaquillaje.com" title="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+      </div> 
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid">      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+        data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#seccion1">Promociones</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#seccion2">Productos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#seccion3">Sugerencias</a>
+          </li>
+          <li class="nav-item ms-lg-3">
+            <a class="nav-link position-relative" href="#" data-bs-toggle="modal" data-bs-target="#modalCarrito">
+              <i class="fas fa-shopping-cart"></i>
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="contador-carrito">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- SECCIÓN 1: PROMOCIONES -->
+  <div class="container-fluid mt-5" id="seccion1">
+    <h1 class="text-center mb-4">Promociones</h1>    
+    <div id="carouselPromociones" class="carousel slide" data-bs-ride="carousel">
+      
+      <!-- Indicadores -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselPromociones" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselPromociones" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselPromociones" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+
+      <!-- Slides -->
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="imagenes/2.png" class="d-block w-100 img-fluid rounded" alt="Paleta de sombras de ojos">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Promoción en Sombras</h5>
+            <p>Paletas de colores con hasta 30% de descuento</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="imagenes/4.png" class="d-block w-100 img-fluid rounded" alt="Labial">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Labiales en Oferta</h5>
+            <p>Encuentra tu tono favorito con descuentos especiales</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="imagenes/5.png" class="d-block w-100 img-fluid rounded" alt="Rubor">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Promoción en rubores</h5>
+            <p>Rubores profesionales a precios increíbles</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Controles -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselPromociones" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselPromociones" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- SECCIÓN 2: PRODUCTOS -->
+  <div class="container-fluid my-5" id="seccion2">
+    <h1 class="text-center mb-4">Nuestros Productos</h1>
+    <div class="row">
+
+      <!-- Barra lateral de categorías -->
+      <aside class="col-12 col-sm-2 col-md-4 col-lg-3 mb-4">
+        <div class="list-group">
+          <a href="#" class="list-group-item list-group-item-action active" aria-current="true">
+            Categorías
+          </a>
+          <a href="#" class="list-group-item list-group-item-action">Rostro</a>
+          <a href="#" class="list-group-item list-group-item-action">Ojos</a>
+          <a href="#" class="list-group-item list-group-item-action">Labios</a>
+          <a href="#" class="list-group-item list-group-item-action">Cejas</a>
+        </div>
+      </aside>
+
+      <!-- Productos -->
+      <section class="col-12 col-sm-10 col-md-8 col-lg-9">
+        <div class="row g-3" id="productos-container">
+
+          <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+            <div class="card h-100 text-center border">
+              <img src="imagenes/9.png" class="card-img-top img-fluid" alt="Serum reafirmante">
+              <div class="card-body">
+                <h6 class="card-title">Serum reafirmante</h6>
+                <p class="card-text">$25.000</p>
+                <button class="btn btn-primary btn-sm agregar-carrito" 
+                        data-nombre="Serum reafirmante" data-precio="25000">Agregar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+            <div class="card h-100 text-center border">
+              <img src="imagenes/10.png" class="card-img-top img-fluid" alt="Labial con gloss">
+              <div class="card-body">
+                <h6 class="card-title">Labial con gloss</h6>
+                <p class="card-text">$15.000</p>
+                <button class="btn btn-primary btn-sm agregar-carrito"
+                        data-nombre="Labial con gloss" data-precio="15000">Agregar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+            <div class="card h-100 text-center border">
+              <img src="imagenes/8.png" class="card-img-top img-fluid" alt="Crema corporal">
+              <div class="card-body">
+                <h6 class="card-title">Crema corporal</h6>
+                <p class="card-text">$18.000</p>
+                <button class="btn btn-primary btn-sm agregar-carrito"
+                        data-nombre="Crema corporal" data-precio="18000">Agregar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+            <div class="card h-100 text-center border">
+              <img src="imagenes/12.png" class="card-img-top img-fluid" alt="Crema hidra gel">
+              <div class="card-body">
+                <h6 class="card-title">Crema hidra gel</h6>
+                <p class="card-text">$20.000</p>
+                <button class="btn btn-primary btn-sm agregar-carrito"
+                        data-nombre="Crema hidra gel" data-precio="20000">Agregar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+            <div class="card h-100 text-center border">
+              <img src="imagenes/11.png" class="card-img-top img-fluid" alt="Serum hidratante">
+              <div class="card-body">
+                <h6 class="card-title">Serum hidratante</h6>
+                <p class="card-text">$17.000</p>
+                <button class="btn btn-primary btn-sm agregar-carrito"
+                        data-nombre="Serum hidratante" data-precio="17000">Agregar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+            <div class="card h-100 text-center border">
+              <img src="imagenes/1.png" class="card-img-top img-fluid" alt="Kit básico de maquillaje">
+              <div class="card-body">
+                <h6 class="card-title">Kit básico de maquillaje</h6>
+                <p class="card-text">$17.000</p>
+                <button class="btn btn-primary btn-sm agregar-carrito"
+                        data-nombre="Kit básico de maquillaje" data-precio="17000">Agregar</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- SECCIÓN 3: FORMULARIO DE SUGERENCIAS -->
+  <div class="container-fluid" id="seccion3">    
+    <h1 class="text-center mb-4">Sugerencias</h1> 
+    <h2 class="text-center mb-4">Formulario para el registro de nuevos productos a ofertar</h2>
+    <p class="lead">
+      Solicitamos el correo electrónico para poder mantenerte al tanto de las promociones de tu producto deseado
+    </p>
+
+    <form id="formularioSugerencia" onsubmit="return validarFormulario()">
+      <!-- Correo para registrar al usuario -->
+      <div class="mb-3">
+        <label for="correo-electronico" class="form-label">Correo Electrónico:</label>
+        <input type="email" id="correo-electronico" name="correo-electronico" class="form-control" placeholder="correo@ejemplo.com">
+        <label class="text-danger form-text" id="errorCorreo"></label>
+      </div>  
+        
+      <!-- Tipo de Producto -->
+      <div class="mb-3">
+        <label for="producto_recomendado" class="form-label">Tipo de Producto:</label>
+        <select id="producto_recomendado" name="tipo-producto_recomendado" class="form-select">
+          <option value="" disabled selected>Seleccione un tipo de producto</option>
+          <option value="rostro">Rostro</option>
+          <option value="cuerpo">Cuerpo</option>
+          <option value="cabello">Cabello</option>
+          <option value="tratamiento">Tratamiento</option>
+        </select>
+        <label class="text-danger form-text" id="errorProducto_recomendado"></label>
+      </div>      
+        
+      <!-- Nombre del producto -->
+      <div class="mb-3">
+        <label for="nombre_producto" class="form-label">Nombre:</label>
+        <input type="text" id="nombre_producto" name="nombre_producto" class="form-control" placeholder="Nombre del producto">
+        <label class="text-danger form-text" id="errorNombre_producto"></label>
+      </div>    
+
+      <div class="d-flex justify-content-start">
+        <button type="submit" id="btnRegistrar" class="btn btn-primary">Registrar</button>
+      </div>
+    </form>  
+  </div>
+
+  <!-- FOOTER -->
+  <div class="container-fluid my-5">
+    <footer class="text-center text-lg-start footer-custom"> 
+      <div class="text-center text-white p-3 footer-copyright">
+        © 2025 Copyright:
+        <a class="text-white" href="https://www.unicauca.edu.co/">Universidad del Cauca</a>
+      </div>
+    </footer>
+  </div>
+  
+  <!-- Modal Carrito -->
+  <div class="modal fade" id="modalCarrito" tabindex="-1" aria-labelledby="modalCarritoLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalCarritoLabel">Carrito de Compras</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <ul class="list-group" id="lista-carrito">
+            <li class="list-group-item text-center text-muted">Tu carrito está vacío</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <span class="me-auto fw-bold">Total: $<span id="total-carrito">0</span></span>
+          <button type="button" class="btn btn-primary">Finalizar Compra</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Toastify JS -->
+  <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+  
+  <!-- JavaScript personalizado -->
+  <script src="validacion.js"></script>
+  <script src="carrito.js"></script>
+
+</body>
+</html>

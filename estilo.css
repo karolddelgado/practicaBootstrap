@@ -1,0 +1,357 @@
+/* ========================================
+   VARIABLES CSS PERSONALIZADAS
+   ======================================== */
+:root {
+  --rosa-principal: #f48fb1;   /* Rosa suave */
+  --rosa-oscuro: #ec407a;      /* Acento */
+  --lila: #ba68c8;             /* Contraste */
+  --gris-suave: #fce4ec;       /* Fondos */
+  --texto: #333;               /* Color de texto */
+}
+
+/* ========================================
+   ESTILOS GENERALES
+   ======================================== */
+body {
+  font-family: 'Roboto Serif', serif;
+  overflow-x: hidden;
+  background-color: var(--gris-suave);
+  color: var(--texto);
+}
+
+/* ========================================
+   HEADER
+   ======================================== */
+header {
+  margin: 0;
+  padding: 0.5rem 0;
+  width: 100%;
+  background-color: var(--rosa-principal);
+  color: white;
+  text-align: center;
+}
+
+header h1 {
+  color: white;
+  margin-bottom: 1rem;
+}
+
+/* ========================================
+   ICONOS SOCIALES
+   ======================================== */
+.social-icons a {
+  color: white;
+  margin: 0 10px;
+  font-size: 1.5rem;
+  transition: color 0.3s ease;
+  text-decoration: none;
+}
+
+.social-icons a:hover {
+  color: #ffe4ec;
+  transform: scale(1.1);
+}
+
+/* ========================================
+   NAVBAR
+   ======================================== */
+.navbar {
+  background-color: var(--rosa-oscuro) !important;
+}
+
+.navbar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.8) !important;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover {
+  color: #fff !important;
+  font-weight: 500;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
+}
+
+/* ========================================
+   BOTONES
+   ======================================== */
+.btn-primary {
+  background-color: var(--lila);
+  border-color: var(--lila);
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--rosa-oscuro);
+  border-color: var(--rosa-oscuro);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn-primary:focus {
+  box-shadow: 0 0 0 0.2rem rgba(186, 104, 200, 0.25);
+}
+
+/* ========================================
+   TÍTULOS
+   ======================================== */
+h1, h2, h5 {
+  color: var(--rosa-oscuro);
+  font-weight: 600;
+}
+
+section h1 {
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+section h1::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: var(--lila);
+  margin: 10px auto;
+  border-radius: 2px;
+}
+
+/* ========================================
+   CARRUSEL
+   ======================================== */
+.carousel-caption h5 {
+  color: #fff;
+  font-weight: 700;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.7);
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px 20px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+.carousel-caption p {
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.7);
+  background-color: rgba(0, 0, 0, 0.3);
+  padding: 5px 15px;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+/* --- Contenedor del carrusel --- */
+#carouselPromociones {
+  max-width: 900px;      /* ancho máximo */
+  max-height: 450px;     /* alto máximo */
+  margin: 0 auto;        /* centrar horizontalmente */
+  background-color: #fff; /* fondo opcional */
+  border-radius: 10px;   /* opcional, esquinas redondeadas */
+  overflow: hidden;      /* oculta cualquier excedente */
+}
+
+/* --- Imágenes dentro del carrusel --- */
+#carouselPromociones .carousel-item img {
+  max-height: 450px;
+  width: auto;         /* mantiene proporción */
+  height: auto;
+  object-fit: contain;  /* encaja dentro del cuadro */
+  margin: 0 auto;       /* centra horizontalmente */
+}
+
+
+
+/* ========================================
+   PRODUCTOS
+   ======================================== */
+.card {
+  transition: all 0.3s ease;
+  border: 1px solid #e0e0e0;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  border-color: var(--lila);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.05);
+}
+
+.card-title {
+  color: var(--rosa-oscuro);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.card-text {
+  color: var(--texto);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+/* ========================================
+   BARRA LATERAL
+   ======================================== */
+.list-group-item.active {
+  background-color: var(--rosa-oscuro);
+  border-color: var(--rosa-oscuro);
+}
+
+.list-group-item:hover:not(.active) {
+  background-color: var(--gris-suave);
+  color: var(--rosa-oscuro);
+}
+
+/* ========================================
+   FORMULARIO
+   ======================================== */
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--lila);
+  box-shadow: 0 0 0 0.2rem rgba(186, 104, 200, 0.25);
+}
+
+.form-label {
+  color: var(--rosa-oscuro);
+  font-weight: 500;
+}
+
+.text-danger {
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.lead {
+  color: var(--texto);
+  margin-bottom: 2rem;
+}
+
+/* ========================================
+   FOOTER
+   ======================================== */
+.footer-custom {
+  background-color: var(--rosa-principal) !important;
+  color: white;
+}
+
+.footer-copyright {
+  background-color: rgba(0, 0, 0, 0.2) !important;
+}
+
+.footer-copyright a {
+  color: white !important;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-copyright a:hover {
+  color: #ffe4ec !important;
+  text-decoration: underline;
+}
+
+/* ========================================
+   MODAL CARRITO
+   ======================================== */
+.modal-header {
+  background-color: var(--rosa-principal);
+  color: white;
+  border-bottom: none;
+}
+
+.modal-title {
+  color: white;
+}
+
+.btn-close {
+  filter: invert(1);
+}
+
+.modal-footer {
+  border-top: 1px solid #e0e0e0;
+}
+
+/* ========================================
+   BADGE CARRITO
+   ======================================== */
+.badge {
+  font-size: 0.7rem;
+}
+
+/* ========================================
+   ANIMACIONES ADICIONALES
+   ======================================== */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+/* ========================================
+   RESPONSIVE ADJUSTMENTS
+   ======================================== */
+@media (max-width: 768px) {
+  .carousel-caption h5 {
+    font-size: 1rem;
+    padding: 8px 15px;
+  }
+  
+  .carousel-caption p {
+    font-size: 0.85rem;
+    padding: 4px 12px;
+  }
+  
+  .card-img-top {
+    height: 150px;
+  }
+  
+  .social-icons a {
+    font-size: 1.2rem;
+    margin: 0 8px;
+  }
+}
+
+@media (max-width: 576px) {
+  header {
+    padding: 1rem 0;
+  }
+  
+  header h1 {
+    font-size: 1.5rem;
+  }
+  
+  .carousel-caption {
+    display: none !important;
+  }
+  
+  .card-img-top {
+    height: 120px;
+  }
+}
+
+/* ========================================
+   UTILIDADES ADICIONALES
+   ======================================== */
+.text-rosa {
+  color: var(--rosa-oscuro) !important;
+}
+
+.bg-rosa {
+  background-color: var(--rosa-principal) !important;
+}
+
+.border-rosa {
+  border-color: var(--lila) !important;
+}
